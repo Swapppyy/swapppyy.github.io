@@ -1229,6 +1229,13 @@ section {
   opacity: 0.8;
 }
 
+/* X (Twitter) logo: inline SVG, because Bootstrap Icons 1.10.5 has no bi-twitter-x */
+.social-links .x-icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+}
+
 footer .custom-logo img {
   filter: brightness(0) invert(1);
   width: 23px; /* Set the desired width */
